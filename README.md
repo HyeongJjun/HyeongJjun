@@ -181,11 +181,7 @@ PR마다 회귀 평가를 통과해야 배포되는 **평가 게이트**를 두�
 ## Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2ea043/HyeongJjun" width="100%" alt="HyeongJjun contribution graph" />
-</p>
-
-<p align="center">
-  <sub>최근 1년 기여 <b>1,600+</b> · 그중 <b>88%</b>가 커밋</sub>
+  <img src="https://streak-stats.demolab.com?user=HyeongJjun&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=6E7681&stroke=30363D&hide_border=true&border_radius=12" alt="HyeongJjun GitHub streak stats" />
 </p>
 
 ---
