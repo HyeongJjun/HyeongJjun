@@ -164,6 +164,31 @@ PR마다 회귀 평가를 통과해야 배포되는 **평가 게이트**를 두�
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 </p>
 
+### 🎧 [KKBOX 고객 이탈 예측 · 리텐션 운영 시스템](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-2Team)
+`2차 프로젝트` `4인 팀` `2026.07 ~ 08` · **ML 모델링 · 백엔드 · 서비스**
+
+음악 구독 고객 99만 명의 이탈 위험을 예측하고, 위험 고객을 캠페인 실행과 고객 알림까지 연결한 End-to-End ML 프로젝트입니다.
+이탈률 6.39%의 불균형 데이터라 Accuracy 대신 **PR-AUC**로 모델을 골랐고, 미래 정보가 섞이지 않게 관측 시점(2017-01-31)을 고정했습니다.
+최종 **LightGBM Test ROC-AUC 0.904 · PR-AUC 0.583**, 상위 5% 위험군은 **Lift 9.6배**입니다.
+
+> **🔁 AX 관점**
+> - **전**: 이탈이 확정된 뒤에야 알고, 캠페인 대상을 사람이 감으로 골라 일괄 발송
+> - **후**: 모델 위험도 × 고객 가치 × 구독 생명주기로 Retention · 긴급 갱신 · Win-back 대상을 자동 선별
+> - **지킨 선**: 모델은 후보만 고르고, 관리자가 대상 · 제외 결과를 검토한 뒤 실행을 확정
+
+- LightGBM · MLP 비교와 최종 v2 모델 결과 검증, 서빙 임계값 · 대시보드 지표를 v2 기준으로 정합
+- MySQL 서빙 DB와 FastAPI(JWT 인증, 관리자 · 고객 · 음악 API) 구현
+- 관리자 캠페인 콘솔(고객 탐색 · 검색 · 페이지네이션)과 고객 화면(알림 읽음 · 혜택 수령 · 결제) 구현
+
+<p>
+  <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SHAP-5C4EE5?style=flat-square"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+</p>
+
 ---
 
 ## Evaluation highlights
