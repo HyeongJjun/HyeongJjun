@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>임형준</b> · AI Agent · AX Developer<br>
-  SK네트웍스 Family AI 캠프 34기 · AI 에이전트 · RAG 챗봇
+  AI 에이전트 · RAG 챗봇 · 평가
 </p>
 
 <p align="center">
@@ -15,8 +15,9 @@
 
 ## 소개
 
-SK네트웍스 Family AI 캠프 34기에서 AI 에이전트와 RAG 챗봇을 만들었습니다.<br>
-1~4차 프로젝트 **PM**, 최종 프로젝트 **APM (산출물 관리)** 를 맡았습니다.
+인테리어 견적 AI 비서와 야구장 안내 챗봇을 만들었습니다.<br>
+검색 방식을 바꾼 뒤 정답률이 71%에서 61%로 떨어진 것을 평가 문항으로 찾아냈고, 리랭커를 더해 90%까지 올렸습니다.<br>
+프로젝트 5회 중 4회는 **PM**, 1회는 **APM (산출물 관리)** 을 맡았습니다.
 
 ### 이렇게 일합니다
 
@@ -28,12 +29,55 @@ SK네트웍스 Family AI 캠프 34기에서 AI 에이전트와 RAG 챗봇을 만
 
 ## 기술
 
-| 분야 | 기술 |
-|---|---|
-| AI | LangGraph, LangChain, OpenAI API, RAG (pgvector, Qdrant, BM25, Reranker), 멀티 에이전트, 의도 분류, 가드레일 |
-| 평가 | 골든셋, Hit@k · MRR, 회귀 평가, LLM-as-a-Judge, Ragas, DeepEval, CI 평가 게이트 |
-| Backend | Python, FastAPI, Django REST Framework, SQLAlchemy, PostgreSQL, Redis, pytest |
-| Frontend · Infra | Next.js, React, TypeScript, Docker Compose, GitHub Actions, AWS |
+**AX (AI Transformation)**<br>
+<img src="https://img.shields.io/badge/업무_흐름_분석-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI·사람_역할_분리-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/계산_엔진_분리-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/근거_기반_답변-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/도입_효과_평가-0F766E?style=flat-square"/>
+
+**Agentic AI**<br>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Orchestrator-374151?style=flat-square"/>
+<img src="https://img.shields.io/badge/Multi--Agent-374151?style=flat-square"/>
+<img src="https://img.shields.io/badge/Intent_Routing-374151?style=flat-square"/>
+<img src="https://img.shields.io/badge/Clarification-374151?style=flat-square"/>
+<img src="https://img.shields.io/badge/Guardrails-374151?style=flat-square"/>
+
+**RAG & Retrieval**<br>
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hybrid_Search-BM25_%2B_Vector-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Reranker-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Chunking-2563EB?style=flat-square"/>
+
+**AI Evaluation**<br>
+<img src="https://img.shields.io/badge/Golden_Set-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hit@k_%2F_MRR-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/Regression_Eval-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM--as--a--Judge-10A37F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ragas-F2A900?style=flat-square"/>
+<img src="https://img.shields.io/badge/DeepEval-5A2D82?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI_Eval_Gate-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+
+**Backend**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
+
+**Frontend & Infra**<br>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
 
 ---
 
