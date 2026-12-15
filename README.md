@@ -1,8 +1,8 @@
-<img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim · AI Agent · AX Developer" />
+<img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim | AI Agent | AX Developer" />
 
 <p align="center">
-  <b>임형준</b> · AX · AI Engineer<br>
-  AI 에이전트 · RAG 챗봇 · 평가
+  <b>임형준</b> | AX / AI Engineer<br>
+  AI 에이전트, RAG 챗봇, 평가
 </p>
 
 <p align="center">
@@ -17,14 +17,14 @@
 
 <p align="center">
   데모가 돌아가는 데서 멈추지 않고<br>
-  <b>금액 · 날짜는 계산 엔진과 DB가 내게 하고, 답이 맞는지는 같은 문항으로 다시 재서 확인</b>하는 <b>AX · AI Engineer</b> 임형준입니다.<br>
+  <b>금액과 날짜는 계산 엔진과 DB가 내게 하고, 답이 맞는지는 같은 문항으로 다시 재서 확인</b>하는 <b>AX / AI Engineer</b> 임형준입니다.<br>
   검색 방식을 바꾼 뒤 정답률이 71%에서 61%로 떨어진 것을 평가 문항으로 찾아 90%까지 올렸고, 프로젝트 5회 중 4회 PM을 맡았습니다.
 </p>
 
 ### 이렇게 일합니다
 
 - 고치기 전에 기준선을 재고, 고친 뒤 같은 문항으로 다시 잽니다 (규정 31문항, 실대화 59문항)
-- 안내 · 설명은 AI에게, 금액 · 날짜 · 확정은 사람과 계산 엔진에게 맡깁니다
+- 안내와 설명은 AI에게, 금액과 날짜, 확정은 사람과 계산 엔진에게 맡깁니다
 - 근거를 못 찾으면 지어내지 않고 모른다고 답하게 합니다
 
 ---
@@ -33,7 +33,7 @@
 
 **AX (AI Transformation)**<br>
 <img src="https://img.shields.io/badge/업무_흐름_분석-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI·사람_역할_분리-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI와_사람_역할_분리-0F766E?style=flat-square"/>
 <img src="https://img.shields.io/badge/계산_엔진_분리-0F766E?style=flat-square"/>
 <img src="https://img.shields.io/badge/근거_기반_답변-0F766E?style=flat-square"/>
 <img src="https://img.shields.io/badge/도입_효과_평가-0F766E?style=flat-square"/>
@@ -86,22 +86,22 @@
 ## 프로젝트
 
 ### [믿집: 반셀프 인테리어 AI 비서 '재재'](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-1TEAM)
-`최종 프로젝트` `5인 팀 · APM` `2026.10 ~ 12` · **APM (산출물 관리) · 에이전트 개발 · 백엔드**
+`최종 프로젝트` `5인 팀` `APM` `2026.10 ~ 12` **APM(산출물 관리), 에이전트 개발, 백엔드**
 
-처음 인테리어를 하는 고객이 견적 · 업체 · 공정을 직접 챙기도록 돕는 서비스와, 그 과정을 안내하는 AI 비서입니다.
+처음 인테리어를 하는 고객이 견적, 업체, 공정을 직접 챙기도록 돕는 서비스와, 그 과정을 안내하는 AI 비서입니다.
 질문은 입구 관문(규칙 + 의도 분류, 확신 0.7 미만이면 되물음)을 지나 오케스트레이터로 가고,
-두 공종이 섞인 질문은 조각으로 나눠 담당 에이전트(가이드 · 공종 · 견적 설명 · 일정)를 최대 3번 부른 뒤 공정 순서로 합칩니다.
-마지막 출력 검사가 근거 없는 숫자 문장을 빼고 개인정보를 가립니다. 금액 · 날짜는 계산 엔진만 만들고, 에이전트는 DB에 쓰지 않습니다.
+두 공종이 섞인 질문은 조각으로 나눠 담당 에이전트(가이드, 공종, 견적 설명, 일정)를 최대 3번 부른 뒤 공정 순서로 합칩니다.
+마지막 출력 검사가 근거 없는 숫자 문장을 빼고 개인정보를 가립니다. 금액과 날짜는 계산 엔진만 만들고, 에이전트는 DB에 쓰지 않습니다.
 
 > **AX 관점**
-> - **전**: 고객이 업체마다 양식이 다른 견적서를 직접 비교하고, 공정 순서 · 일정을 혼자 챙김
-> - **후**: 견적서 235건으로 만든 시장견적서가 기준을 잡고, AI 비서가 단계마다 다음 할 일을 먼저 알려줌. 고객이 한 줄로 말하면 입력 폼이, 업체가 말로 적으면 기간 · 견적서 칸이 채워짐
-> - **지킨 선**: 업체 확정 · 공정표 확정 · 일정 변경 승인은 사람이 누른 요청으로만. 금액 · 날짜는 계산 엔진이 만들고 AI는 설명만 함
+> - **전**: 고객이 업체마다 양식이 다른 견적서를 직접 비교하고, 공정 순서와 일정을 혼자 챙김
+> - **후**: 견적서 235건으로 만든 시장견적서가 기준을 잡고, AI 비서가 단계마다 다음 할 일을 먼저 알려줌. 고객이 한 줄로 말하면 입력 폼이, 업체가 말로 적으면 기간과 견적서 칸이 채워짐
+> - **지킨 선**: 업체 확정, 공정표 확정, 일정 변경 승인은 사람이 누른 요청으로만. 금액과 날짜는 계산 엔진이 만들고 AI는 설명만 함
 
-- LangGraph 한 턴 실행 그래프, 입구 관문, 오케스트레이터 · 담당 에이전트 구조 설계 · 구현
-- 의도 분류 · 되물음 · 시공일지 RAG 평가 문항과 실행기 구축. 처음 보는 문장 67개에서 의도 분류 정확도 **94%**, 지어낸 숫자 **0건**
-- AI 비서 대화와 진행 보드 연동, 실측 요청 · 날짜 묶음 처리, 최종견적서 버전 관리, 동시 요청 409 처리
-- APM으로 8주간 주차별 산출물 일정 · 제출 관리, 최종 README와 시연 영상 정리
+- LangGraph 한 턴 실행 그래프, 입구 관문, 오케스트레이터, 담당 에이전트 구조를 팀과 함께 설계
+- 의도 분류, 되물음, 시공일지 RAG 평가 문항과 실행기 구축. 처음 보는 문장 67개에서 의도 분류 정확도 **94%**, 지어낸 숫자 **0건**
+- AI 비서 대화와 진행 보드 연동, 실측 요청과 날짜 묶음 처리, 최종견적서 버전 관리, 동시 요청 409 처리
+- APM으로 8주간 주차별 산출물 일정과 제출 관리, 최종 README와 시연 영상 정리
 
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
@@ -114,16 +114,16 @@
 </p>
 
 ### [KBO 직관 가이드 챗봇 (4차 고도화)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-5Team)
-`4차 프로젝트` `5인 팀 · PM` `2026.09 ~ 10` · **LLM · QA**
+`4차 프로젝트` `5인 팀` `PM` `2026.09 ~ 10` **LLM, QA**
 
-야구장 초보 팬의 질문(반입 · 주차 · 일정 · 맛집)에 답하는 챗봇을 LangGraph 멀티 에이전트로 다시 짠 고도화 프로젝트입니다.
+야구장 초보 팬의 질문(반입, 주차, 일정, 맛집)에 답하는 챗봇을 LangGraph 멀티 에이전트로 다시 짠 고도화 프로젝트입니다.
 범위 밖 질문을 막는 가드 → 질문 분류 → 필요한 도구만 붙이는 동적 할당 → 하위 에이전트 흐름이며,
 PR마다 회귀 평가를 통과해야 배포되는 평가 게이트를 두었습니다.
 
 - 하이브리드 검색(BM25 + Vector RRF)이 Hit@1을 0.613으로 떨어뜨린 원인을 찾고 리랭커로 해결 → **Hit@1 0.710 → 0.903, MRR 0.811 → 0.952**
 - 규정집 청킹 변형을 평가 문항으로 비교해 청크 설정 결정
 - 실대화 평가 `chat_eval` 59문항으로 수정 전후 비교 (58/59 통과), 편의시설 질문 가드 오판정을 고쳐 10회 반복 통과 **3/10 → 10/10**
-- KBO 하이라이트 장면 검색 에이전트, QA 수정 사이클(날씨 · 길찾기 · 가드), PM으로 3차 피드백 분석 · 우선순위
+- KBO 하이라이트 장면 검색 에이전트, QA 수정 사이클(날씨, 길찾기, 가드), PM으로 3차 피드백을 분석해 4차 우선순위 결정
 
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
@@ -136,14 +136,14 @@ PR마다 회귀 평가를 통과해야 배포되는 평가 게이트를 두었�
 </p>
 
 ### [KBO 직관 가이드 챗봇](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-3rd-5Team)
-`3차 프로젝트` `5인 팀 · PM` `2026.08 ~ 09` · **데이터 · RAG · LLM**
+`3차 프로젝트` `5인 팀` `PM` `2026.08 ~ 09` **데이터, RAG, LLM**
 
 "잠실 경기 전에 뭐 먹고, 주차는 어디에, 뭘 가져가면 안 돼?"를 한 번에 묻고, 경기 전후 코스를 지도로 받는 챗봇입니다.
-구장 문서는 RAG로, 일정 · 순위 같은 정확한 값은 야구 DB를 조회하는 SQL 도구로 답하도록 한 파이프라인에서 두 경로를 함께 씁니다.
+구장 문서는 RAG로, 일정과 순위 같은 정확한 값은 야구 DB를 조회하는 SQL 도구로 답하도록 한 파이프라인에서 두 경로를 함께 씁니다.
 
-- 구장 · 반입물품 · 재입장 등 CSV 15개 정규화와 검색용 content 컬럼 설계
-- pgvector 인덱싱(build_index), 청킹 · 임베딩, RAG와 야구 DB 도구를 합친 단일 파이프라인
-- 야구 SQL 검증기 버그(AND · OR · CASE 거부) 수정, 직관 코스 지도 자동 표시
+- 구장, 반입물품, 재입장 등 CSV 15개 정규화와 검색용 content 컬럼 설계
+- pgvector 인덱싱(build_index), 청킹과 임베딩, RAG와 야구 DB 도구를 합친 단일 파이프라인
+- 야구 SQL 검증기 버그(AND, OR, CASE 거부) 수정, 직관 코스 지도 자동 표시
 
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
@@ -154,16 +154,16 @@ PR마다 회귀 평가를 통과해야 배포되는 평가 게이트를 두었�
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 </p>
 
-### [KKBOX 고객 이탈 예측 · 리텐션 운영 시스템](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-2Team)
-`2차 프로젝트` `4인 팀 · PM` `2026.07 ~ 08` · **ML 모델링 · 백엔드 · 서비스**
+### [KKBOX 고객 이탈 예측 및 리텐션 운영 시스템](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-2Team)
+`2차 프로젝트` `4인 팀` `PM` `2026.07 ~ 08` **ML 모델링, 백엔드, 서비스**
 
 음악 구독 고객 99만 명의 이탈 위험을 예측하고, 위험 고객을 캠페인 실행과 고객 알림까지 연결한 End-to-End ML 프로젝트입니다.
 이탈률 6.39%의 불균형 데이터라 Accuracy 대신 PR-AUC로 모델을 골랐고, 미래 정보가 섞이지 않게 관측 시점(2017-01-31)을 고정했습니다.
-최종 **LightGBM Test ROC-AUC 0.904 · PR-AUC 0.583**, 상위 5% 위험군은 **Lift 9.6배**입니다.
+최종 **LightGBM Test ROC-AUC 0.904, PR-AUC 0.583**, 상위 5% 위험군은 **Lift 9.6배**입니다.
 
-- LightGBM · MLP 비교와 최종 v2 모델 결과 검증, 서빙 임계값 · 대시보드 지표를 v2 기준으로 정합
-- MySQL 서빙 DB와 FastAPI(JWT 인증, 관리자 · 고객 · 음악 API) 구현
-- 관리자 캠페인 콘솔(고객 탐색 · 검색 · 페이지네이션)과 고객 화면(알림 읽음 · 혜택 수령 · 결제) 구현
+- LightGBM과 MLP 비교와 최종 v2 모델 결과 검증, 서빙 임계값과 대시보드 지표를 v2 기준으로 정합
+- MySQL 서빙 DB와 FastAPI(JWT 인증, 관리자, 고객, 음악 API) 구현
+- 관리자 캠페인 콘솔(고객 탐색, 검색, 페이지네이션)과 고객 화면(알림 읽음, 혜택 수령, 결제) 구현
 
 <p>
   <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square"/>
