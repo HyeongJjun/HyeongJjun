@@ -1,14 +1,14 @@
-<img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim | AI Agent | AX Developer" />
+<img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim | AI Engineer" />
 
 <p align="center">
-  <b>임형준</b> | AX / AI Engineer<br>
+  <b>임형준</b> | AI Engineer<br>
   AI 에이전트, RAG 챗봇, 평가
 </p>
 
 <p align="center">
   <a href="mailto:bazzi8121@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="mailto:joon990912@naver.com"><img src="https://img.shields.io/badge/Naver_Mail-0d1117?style=for-the-badge&logo=naver&logoColor=03C75A" alt="Naver Mail"></a>
-  <a href="https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-1TEAM"><img src="https://img.shields.io/badge/Final_Project-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Final Project"></a>
+  <a href="https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-1TEAM"><img src="https://img.shields.io/badge/믿집-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="믿집 저장소"></a>
 </p>
 
 ---
@@ -17,7 +17,7 @@
 
 <p align="center">
   데모가 돌아가는 데서 멈추지 않고<br>
-  <b>금액과 날짜는 계산 엔진과 DB가 내게 하고, 답이 맞는지는 같은 문항으로 다시 재서 확인</b>하는 <b>AX / AI Engineer</b> 임형준입니다.<br>
+  <b>금액과 날짜는 계산 엔진과 DB가 내게 하고, 답이 맞는지는 같은 문항으로 다시 재서 확인</b>하는 <b>AI Engineer</b> 임형준입니다.<br>
   검색 방식을 바꾼 뒤 검색 첫 문서 정답률이 71%에서 65%로 떨어진 것을 평가 문항 31개로 찾아 90%까지 올렸습니다.
 </p>
 
@@ -31,7 +31,7 @@
 
 ## 기술
 
-**AX (AI Transformation)**<br>
+**AI 업무 설계**<br>
 <img src="https://img.shields.io/badge/업무_흐름_분석-0F766E?style=flat-square"/>
 <img src="https://img.shields.io/badge/AI와_사람_역할_분리-0F766E?style=flat-square"/>
 <img src="https://img.shields.io/badge/계산_엔진_분리-0F766E?style=flat-square"/>
@@ -86,26 +86,25 @@
 ## 프로젝트
 
 ### [믿집: 반셀프 인테리어 AI 비서 '재재'](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-FINAL-1TEAM)
-`최종 프로젝트` `5인 팀` `APM` `2026.10 ~ 12` **APM(산출물 관리), 에이전트 개발, 백엔드**
+`5인 팀` `2026.10 ~ 12` **질문 분류, 출력 검사 보완, 백엔드**
 
 처음 인테리어를 하는 고객이 견적, 업체, 공정을 직접 챙기도록 돕는 서비스와, 그 과정을 안내하는 AI 비서입니다.
 질문은 입구 관문(규칙 + 의도 분류, 확신 0.7 미만이면 되물음)을 지나 오케스트레이터로 가고,
 두 공종이 섞인 질문은 조각으로 나눠 담당 에이전트(가이드, 공종, 견적 설명, 일정)를 최대 3번 부른 뒤 공정 순서로 합칩니다.
 마지막 출력 검사가 근거 없는 숫자 문장을 빼고 개인정보를 가립니다. 금액과 날짜는 계산 엔진만 만들고, 에이전트는 DB에 쓰지 않습니다.
 
-> **AX 관점**
+> **바뀐 점**
 > - **전**: 고객이 업체마다 양식이 다른 견적서를 직접 비교하고, 공정 순서와 일정을 혼자 챙김
 > - **후**: 견적서 235건으로 만든 시장견적서가 기준을 잡고, AI 비서가 단계마다 다음 할 일을 먼저 알려줌. 고객이 한 줄로 말하면 입력 폼이, 업체가 말로 적으면 기간과 견적서 칸이 채워짐
 > - **지킨 선**: 업체 확정, 공정표 확정, 일정 변경 승인은 사람이 누른 요청으로만. 금액과 날짜는 계산 엔진이 만들고 AI는 설명만 함
 
-- LangGraph 한 턴 실행 그래프, 입구 관문, 오케스트레이터, 담당 에이전트 구조를 팀과 함께 설계
-- AI가 금액과 기간을 **"이만 원", "사흘"처럼 한글로 쓰면 숫자 검사를 그대로 통과하던 문제** 수정. "하루 시공량"처럼 통과해야 할 말과 함께 테스트에 추가
+- 입구 관문, 오케스트레이터, 담당 에이전트로 이어지는 구조를 팀과 함께 설계
+- AI가 금액과 기간을 **"이만 원", "사흘"처럼 한글로 쓰면 숫자 검사를 그대로 통과하던 문제** 수정(첫 규칙은 팀원이 작성). "하루 시공량"처럼 통과해야 할 말과 함께 테스트에 추가
 - 의도 분류, 되물음, 시공일지 RAG 평가 문항과 실행기 구축. 따로 떼어 둔 문장 67개에서 의도 분류 모델 정확도 **94%**
 - AI 비서 대화와 진행 보드 연동, 실측 요청과 날짜 묶음 처리, 최종견적서 버전 관리, 동시 요청 409 처리
-- APM으로 8주간 주차별 산출물 일정과 제출 관리, 최종 README와 시연 영상 정리
+- 8주간 주차별 산출물 일정과 제출 관리, README와 시연 영상 정리
 
 <p>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/pgvector_%2B_BM25-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
@@ -114,8 +113,8 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
 </p>
 
-### [KBO 직관 가이드 챗봇 (4차 고도화)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-5Team)
-`4차 프로젝트` `5인 팀` `PM` `2026.09 ~ 10` **LLM, QA**
+### [KBO 직관 가이드 챗봇](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-4th-5Team)
+`5인 팀` `2026.09 ~ 10` **LLM, QA**
 
 야구장 초보 팬의 질문(반입, 주차, 일정, 맛집)에 답하는 챗봇을 LangGraph 멀티 에이전트로 다시 짠 고도화 프로젝트입니다.
 범위 밖 질문을 막는 가드 → 질문 분류 → 필요한 도구만 붙이는 동적 할당 → 하위 에이전트 흐름이며,
@@ -124,7 +123,7 @@ PR마다 회귀 평가를 통과해야 배포되는 평가 게이트를 두었�
 - 키워드 규칙을 BM25로 바꾸자 규정 검색 Hit@1이 71%에서 65%로 하락. 정답을 올려 주던 키워드 규칙이 빠지고 BM25가 단어만 겹치는 조항까지 위로 올린 것이 원인이라, BM25는 후보를 넓히는 데만 쓰고 최종 순서는 리랭커가 정하게 변경 → **Hit@1 90%, MRR 0.811 → 0.952**
 - 규정집 청킹 변형을 평가 문항으로 비교해 청크 설정 결정
 - 실대화 평가 `chat_eval` 59문항으로 수정 전후 2회씩 비교 (통과 53~55개 → **58개**), 편의시설 질문을 막던 가드를 고쳐 10회 반복 통과 **3/10 → 10/10**
-- KBO 하이라이트 장면 검색 에이전트, QA 수정 사이클(날씨, 길찾기, 가드), PM으로 3차 피드백을 분석해 4차 우선순위 결정
+- KBO 하이라이트 장면 검색 에이전트, QA 수정 사이클(날씨, 길찾기, 가드), 초기 버전의 피드백을 분석해 개선 우선순위 결정
 
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
@@ -136,8 +135,8 @@ PR마다 회귀 평가를 통과해야 배포되는 평가 게이트를 두었�
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 </p>
 
-### [KBO 직관 가이드 챗봇](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-3rd-5Team)
-`3차 프로젝트` `5인 팀` `PM` `2026.08 ~ 09` **데이터, RAG, LLM**
+### [KBO 직관 가이드 챗봇 (초기 버전)](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-3rd-5Team)
+`5인 팀` `2026.08 ~ 09` **데이터, RAG, LLM**
 
 "잠실 경기 전에 뭐 먹고, 주차는 어디에, 뭘 가져가면 안 돼?"를 한 번에 묻고, 경기 전후 코스를 지도로 받는 챗봇입니다.
 구장 문서는 RAG로, 일정과 순위 같은 정확한 값은 야구 DB를 조회하는 SQL 도구로 답하도록 한 파이프라인에서 두 경로를 함께 씁니다.
@@ -156,15 +155,15 @@ PR마다 회귀 평가를 통과해야 배포되는 평가 게이트를 두었�
 </p>
 
 ### [KKBOX 고객 이탈 예측 및 리텐션 운영 시스템](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN34-2nd-2Team)
-`2차 프로젝트` `4인 팀` `PM` `2026.07 ~ 08` **ML 모델링, 백엔드, 서비스**
+`4인 팀` `2026.07 ~ 08` **위험 점수 적재, 고객 API와 화면, 모델링(3명 공동)**
 
 Kaggle 공개 데이터로 음악 구독 고객 99만 명의 이탈 위험을 예측하고, 위험 고객을 캠페인 실행과 고객 알림까지 연결한 End-to-End ML 프로젝트입니다.
 이탈률 6.39%의 불균형 데이터라 Accuracy 대신 PR-AUC로 모델을 골랐고, 미래 정보가 섞이지 않게 관측 시점(2017-01-31)을 고정했습니다.
 최종 **LightGBM Test ROC-AUC 0.904, PR-AUC 0.583**, 상위 5% 위험군은 **Lift 9.6배**입니다.
 
-- LightGBM과 MLP 비교와 최종 v2 모델 결과 검증, 서빙 임계값과 대시보드 지표를 v2 기준으로 정합
-- MySQL 서빙 DB와 FastAPI(JWT 인증, 관리자, 고객, 음악 API) 구현
-- 관리자 캠페인 콘솔(고객 탐색, 검색, 페이지네이션)과 고객 화면(알림 읽음, 혜택 수령, 결제) 구현
+- LightGBM과 MLP 비교와 최종 v2 모델 결과 검증(3명 공동), 서빙 임계값과 대시보드 지표를 v2 기준으로 정합
+- MySQL 서빙 DB와 위험 점수 적재, FastAPI(JWT 인증, 관리자, 고객, 음악 API) 구현
+- 관리자 화면의 고객 탐색과 검색, 고객 화면(알림 읽음, 혜택 수령, 결제) 구현. 캠페인 대상을 확정하는 기능은 팀원이 주로 작성
 
 <p>
   <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square"/>
@@ -181,12 +180,12 @@ Kaggle 공개 데이터로 음악 구독 고객 99만 명의 이탈 위험을 �
 
 | 프로젝트 | 무엇을 쟀나 | 전 | 후 |
 |---|---|:---:|:---:|
-| 4차 | 규정 검색 Hit@1 (31문항) | 71% | **90%** |
-| 4차 | 규정 검색 MRR (31문항) | 0.811 | **0.952** |
-| 4차 | 편의시설 질문 가드 통과 (10회 반복) | 3/10 | **10/10** |
-| 4차 | 링크 요약 요청 가드 통과 (10회 반복) | 0/10 | **10/10** |
-| 4차 | 실대화 평가 통과 (59문항, 2회씩) | 53~55개 | **58개** |
-| 최종 | 의도 분류 모델 정확도 (따로 떼어 둔 문장 67개) | — | **94%** |
+| KBO 챗봇 | 규정 검색 Hit@1 (31문항) | 71% | **90%** |
+| KBO 챗봇 | 규정 검색 MRR (31문항) | 0.811 | **0.952** |
+| KBO 챗봇 | 편의시설 질문 가드 통과 (10회 반복) | 3/10 | **10/10** |
+| KBO 챗봇 | 링크 요약 요청 가드 통과 (10회 반복) | 0/10 | **10/10** |
+| KBO 챗봇 | 실대화 평가 통과 (59문항, 2회씩) | 53~55개 | **58개** |
+| 믿집 | 의도 분류 모델 정확도 (따로 떼어 둔 문장 67개) | — | **94%** |
 
 ---
 
