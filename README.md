@@ -1,7 +1,7 @@
-<img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim | AI Engineer" />
+<img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim | AX / AI Engineer" />
 
 <p align="center">
-  <b>임형준</b> | AI Engineer<br>
+  <b>임형준</b> | AX / AI Engineer<br>
   AI 에이전트, RAG 챗봇, 평가
 </p>
 
@@ -17,7 +17,7 @@
 
 <p align="center">
   데모가 돌아가는 데서 멈추지 않고<br>
-  <b>금액과 날짜는 계산 엔진과 DB가 내게 하고, 답이 맞는지는 같은 문항으로 다시 재서 확인</b>하는 <b>AI Engineer</b> 임형준입니다.<br>
+  <b>금액과 날짜는 계산 엔진과 DB가 내게 하고, 답이 맞는지는 같은 문항으로 다시 재서 확인</b>하는 <b>AX / AI Engineer</b> 임형준입니다.<br>
   검색 방식을 바꾼 뒤 검색 첫 문서 정답률이 71%에서 65%로 떨어진 것을 평가 문항 31개로 찾아 90%까지 올렸습니다.
 </p>
 
