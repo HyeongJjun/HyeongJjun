@@ -1,7 +1,6 @@
 <img src="./assets/eval-banner.svg" width="100%" alt="Hyeongjun Lim | AX / AI Engineer" />
 
 <p align="center">
-  <img src="./assets/profile.png" width="150" alt="임형준 프로필 사진"><br><br>
   <b>임형준</b> | AX / AI Engineer<br>
   AI 에이전트, RAG 챗봇, 평가
 </p>
